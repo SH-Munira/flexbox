@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(238,197,239);
+}
+.parent{
+    width: 1400px; 
+    height:1150px; 
+    background-color: white; 
+    margin: auto; 
+    margin-top: 60px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 100px 40px 70px 40px;
+}
+
+.box{
+    width: 280px;
+    height: 270px;
+    background-color: rgba(147, 4, 172, 0.847);
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    
+}
+.small{
+    width: 55px;
+    height: 55px;
+    background-color: orange;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+.two{
+    display: block;
+    
+}
+.three{
+    flex-wrap: wrap;
+}
+.margin{
+    margin-bottom: 160px;
+}
+.four{
+    justify-content: space-between;
+}
+.five{
+    justify-content: start;
+}
+.six{
+    justify-content: end;
+}
+.seven{
+    justify-content: center;
+}
+.eight{
+    justify-content: space-between;
+}
+.nine{
+    align-items: start;
+}
+.ten{
+    align-items: end;
+}
+.eleven{
+    align-items: center;
+}
+.twelve{
+    justify-content: space-around;
+}
